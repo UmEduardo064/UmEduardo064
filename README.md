@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-
 ## Linguagens mais utilizadas
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=UmEduardo064&layout=compact&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=UmEduardo064&theme=tokyonight)
